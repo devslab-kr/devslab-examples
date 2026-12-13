@@ -15,6 +15,9 @@ repositories {
     mavenCentral()
 }
 
+// Keep Boot 3.5.6 and use the Testcontainers patch compatible with Docker Engine 29.
+extra["testcontainers.version"] = "1.21.4"
+
 dependencies {
     implementation("org.springframework.boot:spring-boot-starter-web")
     implementation("org.mybatis.spring.boot:mybatis-spring-boot-starter:3.0.4")
