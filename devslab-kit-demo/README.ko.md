@@ -57,7 +57,7 @@ Flyway 마이그레이션을 실행하며, 최초 관리자 부트스트랩이 `
 ```bash
 curl -s localhost:8080/admin/api/v1/auth/login \
   -H 'Content-Type: application/json' \
-  -d '{"tenantId":"default","loginId":"admin","password":"admin"}'
+  -d '{"tenantId":"default","loginId":"admin","rawPassword":"admin"}'
 ```
 
 [관리자 콘솔](https://github.com/devslab-kr/devslab-kit-admin-ui)을

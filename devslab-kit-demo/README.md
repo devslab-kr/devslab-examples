@@ -58,7 +58,7 @@ Log in to get a JWT:
 ```bash
 curl -s localhost:8080/admin/api/v1/auth/login \
   -H 'Content-Type: application/json' \
-  -d '{"tenantId":"default","loginId":"admin","password":"admin"}'
+  -d '{"tenantId":"default","loginId":"admin","rawPassword":"admin"}'
 ```
 
 Point the [admin console](https://github.com/devslab-kr/devslab-kit-admin-ui) at
