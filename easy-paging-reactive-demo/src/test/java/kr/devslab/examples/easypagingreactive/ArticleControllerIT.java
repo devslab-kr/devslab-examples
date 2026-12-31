@@ -84,4 +84,15 @@ class ArticleControllerIT {
                 .jsonPath("$.first").isEqualTo(false)
                 .jsonPath("$.last").isEqualTo(true);
     }
+
+    @Test
+    void oversizedRequestIsClampedToMaxPageSize() {
+        // application.yml sets easy-paging.max-page-size: 200.
+        webTestClient.get().uri("/articles?page=0&size=9999")
+            .exchange()
+            .expectStatus().isOk()
+            .expectBody()
+                .jsonPath("$.size").isEqualTo(200)
+                .jsonPath("$.content.length()").isEqualTo(200);
+    }
 }
