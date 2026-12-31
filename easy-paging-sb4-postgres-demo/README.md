@@ -2,7 +2,7 @@
 
 **English** · [한국어](README.ko.md)
 
-> ✨ **Spring Boot 4 line.** This demo runs against the active `0.5.x` line of `easy-paging-spring-boot-starter` (Spring Boot 4 / Spring Framework 7 / Jackson 3). For the Spring Boot 3.3–3.5 maintenance equivalent, see [`easy-paging-postgres-demo`](../easy-paging-postgres-demo/).
+> ✨ **Spring Boot 4 line.** This demo runs against the active `4.x` line of `easy-paging-spring-boot-starter` (Spring Boot 4 / Spring Framework 7 / Jackson 3). For the Spring Boot 3.3–3.5 maintenance equivalent, see [`easy-paging-postgres-demo`](../easy-paging-postgres-demo/).
 
 Production-flavoured runnable example for [`easy-paging-spring-boot-starter`](https://github.com/devslab-kr/easy-paging-spring-boot-starter) against a **real PostgreSQL** instead of H2.
 
